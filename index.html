@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log Camera | Cinematic Mobile Camera</title>
+  <meta
+    name="description"
+    content="Log Camera is a professional mobile camera app for RAW capture, log export, and DNG sequences."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:wght@500;700&family=Sora:wght@300;400;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <header class="top-bar">
+    <p class="brand">LOG CAMERA</p>
+    <a class="cta-link" href="#testing">Get Early Access</a>
+  </header>
+
+  <nav class="snap-nav" aria-label="Section navigation">
+    <a href="#hero" class="dot is-active" data-target="hero" aria-label="Hero"></a>
+    <a href="#capture" class="dot" data-target="capture" aria-label="Capture"></a>
+    <a href="#control" class="dot" data-target="control" aria-label="Control"></a>
+    <a href="#pipeline" class="dot" data-target="pipeline" aria-label="Pipeline"></a>
+    <a href="#testing" class="dot" data-target="testing" aria-label="Testing"></a>
+    <a href="#download" class="dot" data-target="download" aria-label="Download"></a>
+  </nav>
+
+  <main>
+    <section id="hero" class="panel panel-hero">
+      <div class="panel-content">
+        <p class="eyebrow reveal">Mobile Cinema Camera</p>
+        <h1 class="display reveal">Shoot RAW.<br />Grade Without Limits.</h1>
+        <p class="lead reveal">
+          Log Camera captures pristine Bayer data to an efficient .lraw pipeline,
+          then exports to high-bitrate Log video or 16-bit DNG sequences for true post-production freedom.
+        </p>
+        <a href="#capture" class="button reveal">Enter the Workflow</a>
+      </div>
+      <div class="hero-spec reveal" aria-hidden="true">
+        <span>RAW Bayer</span>
+        <span>Log Transfer</span>
+        <span>DNG Sequence</span>
+      </div>
+    </section>
+
+    <section id="capture" class="panel panel-capture">
+      <div class="panel-content two-col">
+        <div>
+          <p class="eyebrow reveal">01 Capture</p>
+          <h2 class="title reveal">Pure Sensor Data, Zero Gimmicks</h2>
+          <p class="lead reveal">
+            Bypass heavy in-camera processing and record frame-by-frame RAW data directly.
+            The deferred export pipeline keeps recording fast while preserving maximum quality.
+          </p>
+        </div>
+        <div class="card reveal">
+          <h3>Built for Reliability</h3>
+          <ul>
+            <li>High-throughput .lraw recording path</li>
+            <li>Live thermal and hardware telemetry</li>
+            <li>Fast storage-aware workflow for long takes</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="control" class="panel panel-control">
+      <div class="panel-content two-col">
+        <div class="card reveal">
+          <h3>Manual Command</h3>
+          <ul>
+            <li>Shutter speed, ISO, and focus lock</li>
+            <li>Custom white balance in Kelvin</li>
+            <li>Drag-to-separate focus and exposure points</li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow reveal">02 Control</p>
+          <h2 class="title reveal">Directorial Precision in Your Hands</h2>
+          <p class="lead reveal">
+            Maintain continuity across every shot with deterministic manual tools,
+            cinematic frame guides, and live histogram feedback for accurate exposure.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pipeline" class="panel panel-pipeline">
+      <div class="panel-content">
+        <p class="eyebrow reveal">03 Finish</p>
+        <h2 class="title reveal">A Color Pipeline That Scales</h2>
+        <div class="feature-grid">
+          <article class="feature reveal">
+            <h3>Log Export</h3>
+            <p>Retain highlight and shadow detail with flat transfer profiles ready for grading.</p>
+          </article>
+          <article class="feature reveal">
+            <h3>DNG Sequences</h3>
+            <p>Export 16-bit Adobe DNG frame sequences for advanced workflows in Resolve and Premiere.</p>
+          </article>
+          <article class="feature reveal">
+            <h3>Creative LUTs</h3>
+            <p>Apply custom looks at export while keeping the original capture data untouched.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="testing" class="panel panel-testing">
+      <div class="panel-content">
+        <p class="eyebrow reveal">04 Join the Test Flight</p>
+        <h2 class="title reveal">Help Shape Log Camera</h2>
+        <p class="lead reveal">
+          Take part in early testing and help us refine performance, camera controls, and export workflow.
+          Your feedback directly guides what ships next.
+        </p>
+        <a
+          class="button reveal"
+          href="https://forms.gle/2ySzBBdwsMgbETV2A"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Apply for Testing
+        </a>
+        <p class="testing-link reveal">
+          Form link:
+          <a href="https://forms.gle/2ySzBBdwsMgbETV2A" target="_blank" rel="noopener noreferrer">
+            https://forms.gle/2ySzBBdwsMgbETV2A
+          </a>
+        </p>
+      </div>
+    </section>
+
+
+    <section id="download" class="panel panel-download">
+      <div class="panel-content">
+        <p class="eyebrow reveal">Private by Design</p>
+        <h2 class="title reveal">Your Footage Stays Yours</h2>
+        <p class="lead reveal">
+          Log Camera operates fully on-device. No footage tracking, no cloud upload requirement,
+          and no compromise to your creative control.
+        </p>
+        <a class="button reveal" href="#hero">Back to Top</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
